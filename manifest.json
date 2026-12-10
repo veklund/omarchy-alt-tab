@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.veklund.alt-tab",
+  "name": "Alt Tab",
+  "version": "1.0.0",
+  "author": "veklund",
+  "license": "MIT",
+  "description": "Mac-style Alt+Tab: hold Alt, tap Tab, and pick a window on the current workspace from live previews",
+  "kinds": ["panel"],
+  "keepLoaded": true,
+  "entryPoints": { "panel": "Switcher.qml" }
+}
