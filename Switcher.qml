@@ -57,7 +57,8 @@ Item {
 
   function collect() {
     var all = Hyprland.toplevels.values.filter(function(t) {
-      return t.wayland && t.workspace && Hyprland.focusedWorkspace && t.workspace.id === Hyprland.focusedWorkspace.id
+      // Every normal workspace; special ones (qconsole, popped floats) have negative ids.
+      return t.wayland && t.workspace && t.workspace.id > 0
     })
     all.sort(function(a, b) {
       var ia = root.mru.indexOf(a.address), ib = root.mru.indexOf(b.address)
