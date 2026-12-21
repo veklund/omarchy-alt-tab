@@ -16,7 +16,7 @@ A Mac-style window switcher for the Omarchy shell. Hold Alt and tap Tab to step 
 
 Windows are listed with the most recently used first, so a quick Alt+Tab goes back to the window you used last. If you let go of Alt within about a tenth of a second, it switches straight away and the switcher never appears.
 
-Only windows on the focused workspace are shown. Scratchpad windows are left out.
+Windows from every normal workspace are shown, and picking one switches to its workspace. Special windows (qconsole, popped-out floats) are left out.
 
 ## Requirements
 
